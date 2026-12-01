@@ -25,6 +25,13 @@
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     if (location.protocol === 'file:' || /^(localhost|127\.0\.0\.1|\[::1\]|.*\.localhost)$/.test(location.hostname)) window['ga-disable-G-TEECL2GE5N'] = true;
+    // 自分の端末は数えない：?me=1 を付けて1回開くと、その端末はこの先ずっと数えない（?me=0 で戻す）（2026-12-01）
+    try {
+      var me = new URLSearchParams(location.search).get('me');
+      if (me === '1') { localStorage.setItem('ga-me', '1'); alert('この端末は、これからアクセス解析に数えません。'); }
+      if (me === '0') { localStorage.removeItem('ga-me'); alert('この端末を、またアクセス解析に数えます。'); }
+      if (localStorage.getItem('ga-me') === '1') window['ga-disable-G-TEECL2GE5N'] = true;
+    } catch (e) {}
     gtag('config', 'G-TEECL2GE5N');
   </script>
 </head>
