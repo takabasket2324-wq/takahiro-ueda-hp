@@ -495,6 +495,15 @@
   color: var(--ink);
 }
 
+/* つくったもの（おうち紙しごと） */
+.tp-made { display: grid; grid-template-columns: 96px 1fr; gap: 0 18px; align-items: start; margin-top: 40px; padding-top: 32px; border-top: 1px solid var(--rule); }
+.tp-made img { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--rule); }
+.tp-made h3 { font-family: var(--font-head); font-size: 1.25rem; font-weight: 900; line-height: 1.5; color: var(--ink); }
+.tp-made-name { margin-top: 4px; font-weight: 700; color: var(--ink); }
+.tp-made p:not(.tp-made-name) { margin-top: 4px; font-size: 0.88rem; line-height: 1.8; color: var(--body); }
+.tp-made a { display: inline-block; margin-top: 6px; padding: 8px 0; font-size: 0.9rem; font-weight: 700; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+@media (min-width: 768px) { .tp-made { grid-template-columns: 150px 1fr; gap: 0 28px; max-width: 760px; } }
+
 /* ---------- 最後：無料診断 ---------- */
 .tp-fin {
   padding: 72px 0 80px;
