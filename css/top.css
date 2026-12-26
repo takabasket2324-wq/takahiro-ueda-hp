@@ -301,27 +301,23 @@
   line-height: 1.5;
   color: var(--ink);
 }
-.tp-works small { display: block; font-family: var(--font-main); font-size: 0.78rem; font-weight: 400; color: var(--mute); }
-.tp-works ul { display: grid; gap: 10px; }
+.tp-works ul { display: grid; gap: 10px; list-style: none; }
 .tp-works li {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 12px 16px;
+  padding: 16px 18px;
   border-radius: 12px;
   background: #fff;
-  font-size: 0.95rem;
-  font-weight: 700;
   color: var(--ink);
 }
-.tp-works li span {
-  padding: 0 8px;
-  border: 1px solid currentColor;
-  border-radius: 6px;
-  font-size: 0.78rem;
-  white-space: nowrap;
+.tp-works h4 {
+  font-family: var(--font-head);
+  font-size: 1rem;
+  font-weight: 900;
+  line-height: 1.5;
   color: var(--gold-ink);
 }
+.tp-works p { margin-top: 6px; font-size: 0.92rem; line-height: 1.75; }
+.tp-works p + p { margin-top: 2px; }
+.tp-nw { white-space: nowrap; } /* 名前（公式LINE）を途中で割らない */
 
 /* ---------- 進め方は3段 ---------- */
 .tp-flow { padding: 56px 0; background: #fff; }
@@ -541,8 +537,9 @@
   .tp-line { padding: 0 28px; }
   .tp-hero .tp-line { width: auto; }
   .tp-proof, .tp-flow, .tp-dont, .tp-maker { padding: 96px 0; }
-  .tp-works { grid-template-columns: 1fr 1.4fr; align-items: center; gap: 32px; }
+  .tp-works { grid-template-columns: 1fr 2.4fr; align-items: start; gap: 32px; }
   .tp-works ul { grid-template-columns: 1fr 1fr; }
+  .tp-works h3 { padding-top: 16px; } /* 右の札の中の見出しと高さをそろえる */
   .tp-vows { display: grid; grid-template-columns: 1fr 1fr; column-gap: 56px; }
   .tp-maker-grid { grid-template-columns: 260px 1fr; gap: 0 48px; }
   .tp-maker-photo { grid-row: 1 / 3; }
